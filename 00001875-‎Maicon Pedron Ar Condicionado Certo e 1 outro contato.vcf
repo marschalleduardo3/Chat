@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Maicon Pedron Ar Condicionado Certo;;;
+FN:Maicon Pedron Ar Condicionado Certo
+TEL;type=CELL;type=VOICE;waid=554797227296:+55 47 99722-7296
+END:VCARD_$!<VCard-Separator>!$_BEGIN:VCARD
+VERSION:3.0
+N:;Clean Climatizacao Ar Condicionado Bom;;;
+FN:Clean Climatizacao Ar Condicionado Bom
+X-WA-BIZ-NAME:Denis
+X-WA-BIZ-DESCRIPTION:Instalação e Manutenção
+ORG:Clean Climatizacao;
+TEL;type=CELL;type=VOICE;waid=554791741990:+55 47 99174-1990
+END:VCARD

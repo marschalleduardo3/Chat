@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Erondina;Diarista - Dina;Picarras;;
+FN:Diarista - Dina Picarras Erondina
+item1.TEL:+55 47 99241-8865
+item1.X-ABLabel:Casa
+item2.TEL;waid=554799964659:+55 47 99996-4659
+item2.X-ABLabel:Celular
+END:VCARD
